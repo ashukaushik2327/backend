@@ -24,7 +24,7 @@ app = FastAPI(
 # -----------------------------
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["ai-learning-ashu.netlify.app"],  # ⚠️ production me specific URL dena
+    allow_origins=["https://ai-learning-ashu.netlify.app"],  # ⚠️ production me specific URL dena
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
